@@ -1,0 +1,557 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOUR - Travel & Adventure</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+        <p>Loading Your Adventure...</p>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <i class="fa fa-location-dot"></i>
+            <h1>TOUR</h1>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#destination">DESTINATION</a></li>
+            <li><a href="#book">BOOK</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#gallery">GALLERY</a></li>
+            <li><a href="#feedback">FEEDBACK</a></li>
+            <li><a href="#" class="login-btn" id="loginBtn">LOGIN</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-overlay"></div>
+        <div class="main">
+            <h1 class="fade-in">WELCOME TO OUR TRAVEL WEBSITE</h1>
+            <h2 class="fade-in-delay">Discover amazing destinations and book your next trip with us</h2>
+            <div class="search fade-in-delay-2">
+                <i class="fa fa-search"></i>
+                <select id="searchDestination">
+                    <option value="">-------------- CHOOSE YOUR DESTINATIONS -------------</option>
+                    <option value="MUMBAI">MUMBAI</option>
+                    <option value="GOA">GOA</option>
+                    <option value="MANALI">MANALI</option>
+                    <option value="KERALA">KERALA</option>
+                    <option value="AGRA">AGRA</option>
+                    <option value="DARJEELING">DARJEELING</option>
+                    <option value="PARIS">PARIS</option>
+                    <option value="SINGAPORE">SINGAPORE</option>
+                    <option value="ROME">ROME</option>
+                    <option value="DUBAI">DUBAI</option>
+                    <option value="HONGKONG">HONGKONG</option>
+                </select>
+                <button id="searchBtn">SEARCH</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destination Section -->
+    <section class="dest" id="destination">
+        <div class="heading">
+            <h2>POPULAR DESTINATION</h2>
+        </div>
+        <div class="line"></div>
+        <h3>Domestic destinations</h3>
+        <div class="box">
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1625731226721-b4d51ae70e20" alt="Mumbai">
+                    <div class="overlay-text">MUMBAI</div>
+                </div>
+                <div class="content">
+                    <h4><i class="fa fa-location-dot"></i>MUMBAI</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of MUMBAI.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹10,000 <a href="#" class="details-link" data-destination="Mumbai">View details...</a></p>
+                    <button class="book-btn" data-destination="Mumbai">BOOK NOW</button>
+                </div>
+            </div>
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" alt="Goa">
+                    <div class="overlay-text">GOA</div>
+                </div>
+                <div class="content">
+                    <h4><i class="fa fa-location-dot"></i>GOA</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of GOA.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹20,599 <a href="#" class="details-link" data-destination="Goa">View details...</a></p>
+                    <button class="book-btn" data-destination="Goa">BOOK NOW</button>
+                </div>
+            </div>
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Manali">
+                    <div class="overlay-text">MANALI</div>
+                </div>
+                <div class="content">
+                    <h4><i class="fa fa-location-dot"></i>MANALI</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of MANALI.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹15,999 <a href="#" class="details-link" data-destination="Manali">View details...</a></p>
+                    <button class="book-btn" data-destination="Manali">BOOK NOW</button>
+                </div>
+            </div>
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1554797589-7241bb691973" alt="Darjeeling">
+                    <div class="overlay-text">DARJEELING</div>
+                </div>
+                <div class="content">
+                    <h4><i class="fa fa-location-dot"></i>DARJEELING</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of DARJEELING.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹22,950 <a href="#" class="details-link" data-destination="Darjeeling">View details...</a></p>
+                    <button class="book-btn" data-destination="Darjeeling">BOOK NOW</button>
+                </div>
+            </div>
+        </div>
+        <div class="btn">
+            <button id="viewAllDomestic">VIEW ALL DESTINATIONS</button>
+        </div>
+
+        <h3>International destinations</h3>
+        <div class="box-1">
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd" alt="Singapore">
+                    <div class="overlay-text">SINGAPORE</div>
+                </div>
+                <div class="content1">
+                    <h4><i class="fa fa-location-dot"></i>SINGAPORE</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of SINGAPORE.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹29,999 <a href="#" class="details-link" data-destination="Singapore">View details...</a></p>
+                    <button class="book-btn" data-destination="Singapore">BOOK NOW</button>
+                </div>
+            </div>
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1431274172761-fca41d930114" alt="Paris">
+                    <div class="overlay-text">PARIS</div>
+                </div>
+                <div class="content1">
+                    <h4><i class="fa fa-location-dot"></i>PARIS</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of PARIS.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹26,000 <a href="#" class="details-link" data-destination="Paris">View details...</a></p>
+                    <button class="book-btn" data-destination="Paris">BOOK NOW</button>
+                </div>
+            </div>
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" alt="Dubai">
+                    <div class="overlay-text">DUBAI</div>
+                </div>
+                <div class="content1">
+                    <h4><i class="fa fa-location-dot"></i>DUBAI</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of DUBAI.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹28,999 <a href="#" class="details-link" data-destination="Dubai">View details...</a></p>
+                    <button class="book-btn" data-destination="Dubai">BOOK NOW</button>
+                </div>
+            </div>
+            <div class="box-card animate-on-scroll">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5" alt="Rome">
+                    <div class="overlay-text">ROME</div>
+                </div>
+                <div class="content1">
+                    <h4><i class="fa fa-location-dot"></i>ROME</h4>
+                    <p>Booking our city sightseeing tour is a great way to explore and experience the vibrant city of ROME.</p>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half"></i>
+                    </div>
+                    <p class="price">₹26,000 <a href="#" class="details-link" data-destination="Rome">View details...</a></p>
+                    <button class="book-btn" data-destination="Rome">BOOK NOW</button>
+                </div>
+            </div>
+        </div>
+        <div class="btn_1">
+            <button id="viewAllInternational">VIEW ALL DESTINATIONS</button>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="book" id="book">
+        <div class="form-container animate-on-scroll">
+            <form name="bookingForm" id="bookingForm">
+                <div class="text">BOOK A TOUR</div>
+                <input type="text" name="name" id="name" placeholder="YOUR NAME" required>
+                <span class="error" id="nameError"></span>
+                
+                <input type="email" name="email" id="email" placeholder="YOUR EMAIL" required>
+                <span class="error" id="emailError"></span>
+                
+                <input type="number" name="person" id="person" placeholder="NO OF PERSON" min="1" required>
+                <span class="error" id="personError"></span>
+                
+                <select name="destination" id="destination" required>
+                    <option value="">-------------- CHOOSE YOUR DESTINATIONS -------------</option>
+                    <option value="MUMBAI">MUMBAI</option>
+                    <option value="GOA">GOA</option>
+                    <option value="MANALI">MANALI</option>
+                    <option value="KERALA">KERALA</option>
+                    <option value="AGRA">AGRA</option>
+                    <option value="DARJEELING">DARJEELING</option>
+                    <option value="PARIS">PARIS</option>
+                    <option value="SINGAPORE">SINGAPORE</option>
+                    <option value="ROME">ROME</option>
+                    <option value="DUBAI">DUBAI</option>
+                    <option value="HONGKONG">HONGKONG</option>
+                </select>
+                <span class="error" id="destinationError"></span>
+                
+                <input type="datetime-local" name="date" id="date" required>
+                <span class="error" id="dateError"></span>
+                
+                <input type="number" name="day" id="day" placeholder="ENTER NO. OF DAYS" min="1" required>
+                <span class="error" id="dayError"></span>
+                
+                <button type="submit" class="submit-btn">BOOK NOW</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="heading">
+            <h2>OUR SERVICES</h2>
+        </div>
+        <div class="line"></div>
+        <div class="services-container">
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fa fa-plane"></i>
+                </div>
+                <h3>Flight Booking</h3>
+                <p>Book domestic and international flights at the best prices with our easy booking system.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fa fa-hotel"></i>
+                </div>
+                <h3>Hotel Reservation</h3>
+                <p>Find and book the perfect accommodation for your stay from our wide range of hotels.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fa fa-map-marked-alt"></i>
+                </div>
+                <h3>Tour Packages</h3>
+                <p>Explore our curated tour packages designed to give you the best travel experience.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fa fa-car"></i>
+                </div>
+                <h3>Car Rental</h3>
+                <p>Rent a car for your journey and explore destinations at your own pace and comfort.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fa fa-user-tie"></i>
+                </div>
+                <h3>Tour Guide</h3>
+                <p>Professional tour guides to help you discover hidden gems and local attractions.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">
+                    <i class="fa fa-shield-alt"></i>
+                </div>
+                <h3>Travel Insurance</h3>
+                <p>Stay protected during your travels with comprehensive travel insurance coverage.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="heading">
+            <h2>TRAVEL GALLERY</h2>
+        </div>
+        <div class="line"></div>
+        <div class="gallery-container">
+            <div class="gallery-item animate-on-scroll" data-image="https://images.pexels.com/photos/34274113/pexels-photo-34274113.jpeg">
+                <img src="https://images.pexels.com/photos/34274113/pexels-photo-34274113.jpeg" alt="Gallery 1">
+                <div class="gallery-overlay">
+                    <i class="fa fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-image="https://images.pexels.com/photos/34250772/pexels-photo-34250772.jpeg">
+                <img src="https://images.pexels.com/photos/34250772/pexels-photo-34250772.jpeg" alt="Gallery 2">
+                <div class="gallery-overlay">
+                    <i class="fa fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-image="https://images.pexels.com/photos/34250773/pexels-photo-34250773.jpeg">
+                <img src="https://images.pexels.com/photos/34250773/pexels-photo-34250773.jpeg" alt="Gallery 3">
+                <div class="gallery-overlay">
+                    <i class="fa fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-image="https://images.pexels.com/photos/2115367/pexels-photo-2115367.jpeg">
+                <img src="https://images.pexels.com/photos/2115367/pexels-photo-2115367.jpeg" alt="Gallery 4">
+                <div class="gallery-overlay">
+                    <i class="fa fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-image="https://images.pexels.com/photos/325185/pexels-photo-325185.jpeg">
+                <img src="https://images.pexels.com/photos/325185/pexels-photo-325185.jpeg" alt="Gallery 5">
+                <div class="gallery-overlay">
+                    <i class="fa fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-image="https://images.pexels.com/photos/618079/pexels-photo-618079.jpeg">
+                <img src="https://images.pexels.com/photos/618079/pexels-photo-618079.jpeg" alt="Gallery 6">
+                <div class="gallery-overlay">
+                    <i class="fa fa-search-plus"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="feedback" id="feedback">
+        <div class="heading">
+            <h2>CUSTOMER FEEDBACK</h2>
+        </div>
+        <div class="line"></div>
+        <div class="testimonials-container">
+            <div class="testimonial-card animate-on-scroll">
+                <div class="quote-icon">
+                    <i class="fa fa-quote-left"></i>
+                </div>
+                <p class="testimonial-text">"Amazing experience! The tour package was well organized and the destinations were breathtaking. Highly recommended!"</p>
+                <div class="customer-info">
+                    <div class="customer-image">
+                        <i class="fa fa-user-circle"></i>
+                    </div>
+                    <div class="customer-details">
+                        <h4>Rajesh Kumar</h4>
+                        <div class="stars">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card animate-on-scroll">
+                <div class="quote-icon">
+                    <i class="fa fa-quote-left"></i>
+                </div>
+                <p class="testimonial-text">"Best travel agency! They took care of everything from flights to hotels. Our Goa trip was unforgettable!"</p>
+                <div class="customer-info">
+                    <div class="customer-image">
+                        <i class="fa fa-user-circle"></i>
+                    </div>
+                    <div class="customer-details">
+                        <h4>Priya Sharma</h4>
+                        <div class="stars">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-half"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card animate-on-scroll">
+                <div class="quote-icon">
+                    <i class="fa fa-quote-left"></i>
+                </div>
+                <p class="testimonial-text">"Professional service and great prices. Our Paris trip was a dream come true. Thank you TOUR!"</p>
+                <div class="customer-info">
+                    <div class="customer-image">
+                        <i class="fa fa-user-circle"></i>
+                    </div>
+                    <div class="customer-details">
+                        <h4>Amit Patel</h4>
+                        <div class="stars">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Feedback Form -->
+        <div class="feedback-form-container animate-on-scroll">
+            <h3>Share Your Experience</h3>
+            <form id="feedbackForm">
+                <input type="text" name="feedbackName" id="feedbackName" placeholder="Your Name" required>
+                <input type="email" name="feedbackEmail" id="feedbackEmail" placeholder="Your Email" required>
+                <select name="rating" id="rating" required>
+                    <option value="">Rate Your Experience</option>
+                    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ Very Good</option>
+                    <option value="3">⭐⭐⭐ Good</option>
+                    <option value="2">⭐⭐ Fair</option>
+                    <option value="1">⭐ Poor</option>
+                </select>
+                <textarea name="feedbackMessage" id="feedbackMessage" placeholder="Share your experience..." rows="5" required></textarea>
+                <button type="submit" class="submit-btn">SUBMIT FEEDBACK</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fa fa-location-dot"></i> TOUR</h3>
+                <p>Your trusted travel partner for unforgettable journeys around the world.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destination">Destinations</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fa fa-phone"></i> +91 1234567890</p>
+                <p><i class="fa fa-envelope"></i> info@tour.com</p>
+                <p><i class="fa fa-map-marker-alt"></i> Mumbai, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TOUR Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeLogin">&times;</span>
+            <div id="form-container-toggle">
+                <form id="loginForm">
+                    <h2>Login to Your Account</h2>
+                    <input type="email" id="loginEmail" placeholder="Email Address" required>
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                    <button type="submit" class="submit-btn">LOGIN</button>
+                    <p class="modal-footer">Don't have an account? <a href="#" id="showSignup">Sign Up</a></p>
+                </form>
+
+                <form id="signupForm" style="display: none;">
+                    <h2>Create New Account</h2>
+                    <input type="text" id="signupName" placeholder="Your Name" required>
+                    <input type="email" id="signupEmail" placeholder="Email Address" required>
+                    <input type="password" id="signupPassword" placeholder="Password" required>
+                    <input type="password" id="signupConfirmPassword" placeholder="Confirm Password" required>
+                    <button type="submit" class="submit-btn">SIGN UP</button>
+                    <p class="modal-footer">Already have an account? <a href="#" id="showLogin">Log In</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- Details Modal -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-content details-modal-content">
+            <span class="close-btn" id="closeDetails">&times;</span>
+            <h2 id="modalTitle">Destination Details</h2>
+            <div id="modalBody">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox for Gallery -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox" id="closeLightbox">&times;</span>
+        <img src="" alt="Lightbox Image" id="lightboxImage">
+        <div class="lightbox-controls">
+            <button class="prev-btn" id="prevBtn"><i class="fa fa-chevron-left"></i></button>
+            <button class="next-btn" id="nextBtn"><i class="fa fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
